@@ -1,0 +1,6 @@
+interface:
+  display_name: "PDF Homework Answer HTML"
+  short_description: "Create editable answer HTML from worksheet PDFs."
+  default_prompt: "Use $pdf-homework-answer-html to create an editable answer HTML from this worksheet PDF and homework directory."
+policy:
+  allow_implicit_invocation: true
